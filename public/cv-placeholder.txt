@@ -1,0 +1,5 @@
+CV PLACEHOLDER
+
+Replace this file with your resume PDF and update the Download CV link in app/page.tsx.
+
+Suggested filename: public/your-name-cv.pdf
